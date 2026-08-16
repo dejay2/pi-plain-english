@@ -1,0 +1,12 @@
+{
+  "name": "pi-plain-english",
+  "version": "1.0.0",
+  "description": "Pi extension that forces the AI to explain everything in plain English with real-life analogies — no jargon.",
+  "license": "MIT",
+  "pi": {
+    "extensions": ["./extensions"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
